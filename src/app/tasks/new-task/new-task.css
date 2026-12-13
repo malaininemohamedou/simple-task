@@ -1,0 +1,44 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 10;
+}
+
+dialog {
+  position: fixed;
+  top: 10vh;
+  width: 30rem;
+  max-width: 90%;
+  border: none;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: #2a2134;
+  color: #e0d9e6;
+  z-index: 11;
+}
+
+label,
+input,
+textarea {
+  display: block;
+  width: 100%;
+}
+
+label {
+  margin-bottom: 0.4rem;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 0.4rem;
+  border: 1px solid #c3b6d1;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
